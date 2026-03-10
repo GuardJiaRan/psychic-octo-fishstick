@@ -1,0 +1,35 @@
+[
+  {
+    "id": "google_search_001",
+    "title": "人工智能技术在2024年的最新进展",
+    "url": "https://example.com/ai-2024",
+    "snippet": "人工智能技术在2024年取得了重大突破，特别是在自然语言处理和计算机视觉领域...",
+    "source": "google",
+    "timestamp": "2024-01-15T10:30:00",
+    "relevance_score": 0.95,
+    "keywords": ["人工智能", "2024", "技术", "进展"],
+    "category": "技术"
+  },
+  {
+    "id": "bing_search_002",
+    "title": "机器学习算法优化研究",
+    "url": "https://example.com/ml-optimization",
+    "snippet": "研究人员提出了新的机器学习算法优化方法，显著提升了模型训练效率...",
+    "source": "bing",
+    "timestamp": "2024-01-15T09:15:00",
+    "relevance_score": 0.88,
+    "keywords": ["机器学习", "算法", "优化", "效率"],
+    "category": "研究"
+  },
+  {
+    "id": "duckduckgo_search_003",
+    "title": "深度学习在医疗诊断中的应用",
+    "url": "https://example.com/dl-medical",
+    "snippet": "深度学习技术在医疗诊断领域展现出巨大潜力，帮助医生提高诊断准确率...",
+    "source": "duckduckgo",
+    "timestamp": "2024-01-15T08:45:00",
+    "relevance_score": 0.82,
+    "keywords": ["深度学习", "医疗", "诊断", "准确率"],
+    "category": "应用"
+  }
+]

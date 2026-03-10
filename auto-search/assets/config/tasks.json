@@ -1,0 +1,38 @@
+{
+  "tasks": [
+    {
+      "id": "tech_news_monitor",
+      "name": "科技新闻监控",
+      "command": "python keyword_search.py \"人工智能,机器学习,区块链\" --sources techcrunch,github",
+      "schedule": "daily",
+      "enabled": true,
+      "max_retries": 3,
+      "timeout": 600,
+      "working_dir": "/home/raze/.openclaw/workspace/skills/auto-search/auto-search/scripts",
+      "env_vars": {
+        "LOG_LEVEL": "INFO",
+        "OUTPUT_DIR": "/home/raze/.openclaw/workspace/skills/auto-search/auto-search/data"
+      }
+    },
+    {
+      "id": "price_monitor",
+      "name": "产品价格监控",
+      "command": "python web_scraper.py --config price_config.json --output price_data.json",
+      "schedule": "hourly",
+      "enabled": true,
+      "max_retries": 2,
+      "timeout": 300,
+      "working_dir": "/home/raze/.openclaw/workspace/skills/auto-search/auto-search/scripts"
+    },
+    {
+      "id": "academic_papers",
+      "name": "学术论文收集",
+      "command": "python keyword_search.py \"machine learning,deep learning,natural language processing\" --sources arxiv,google_scholar",
+      "schedule": "daily",
+      "enabled": true,
+      "max_retries": 3,
+      "timeout": 900,
+      "working_dir": "/home/raze/.openclaw/workspace/skills/auto-search/auto-search/scripts"
+    }
+  ]
+}
